@@ -54,6 +54,14 @@ Top blockers:
   `add-agentclaw-agent-or-skill` skill and a SessionStart hook (`pnpm install`).
   `.gitignore` now ignores only `.claude/settings.local.json`, not all of `.claude/`.
 
+- 2026-11-28: Added **Phase M (modernization)** to `docs/FIX_PLAN.md`. The direction
+  is to reposition AgentClaw as the open-source governance and memory layer for AI
+  agents in Slack, and to rebuild the core on a tool-calling agent loop (M.1), built-in
+  tools instead of text markers (M.2), approvals enforced on tools with pause and
+  resume (M.3), an MCP client (M.4), the Agent Skills `SKILL.md` format (M.5), and
+  current models with prompt caching (M.6). Phase M starts after Phases 0–1. New
+  skills should be written in the SKILL.md format (after M.5), not as flat files.
+
 ## Resolved
 
 (none yet)
