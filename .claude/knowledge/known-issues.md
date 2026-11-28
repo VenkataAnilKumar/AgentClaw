@@ -4,7 +4,20 @@ This is the persistent memory for Claude sessions. Each session starts from a fr
 clone, so record findings and decisions here. When an item is fixed, move it to
 "Resolved", with the commit or PR.
 
-## Open issues (found 2026-11-28)
+## Fix plan
+
+The full review (2026-11-28) and the phased plan are in `docs/FIX_PLAN.md`. Its IDs
+(P0.1, P1.3, …) are the canonical names for issues. Reference them in commits.
+Top blockers:
+- P0.1: `@gtm` doesn't resolve to `gtm-agent`.
+- P0.2: the router is never called.
+- P0.3: gates are never posted to Slack.
+- P0.5: nothing creates bootstrap files.
+- P0.7: the heartbeat keeps only the last company.
+- P1.1: secrets are stored in plain text.
+- P1.4: the REST memory API allows actor spoofing.
+
+## Open issues (found 2026-11-28, first pass)
 
 - [ ] **No tests or linter.** Only `tsc` type checking exists. The best first
       candidates for tests are `output-parser.ts`, the bootstrap parsers in
