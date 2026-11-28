@@ -38,8 +38,8 @@ tsconfig.tsbuildinfo
 .DS_Store
 Thumbs.db
 
-# Claude Code / AI tool local settings
-.claude/
+# Claude Code local-only settings (project .claude/ config is committed)
+.claude/settings.local.json
 
 # Internal AI copilot context — not for public repo
 COPILOT_CONTEXT.md
